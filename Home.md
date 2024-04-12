@@ -67,6 +67,7 @@
   - 川の洞窟
   - 雪原
 ## ゲームの流れ
+https://www.mindmeister.com/app/map/3240779199
 - ゲーム開始
   - 収集
   - 収集.木材
